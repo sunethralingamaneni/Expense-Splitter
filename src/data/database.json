@@ -1,0 +1,13 @@
+{"groups": [{
+    "groupName": "Sunday Brunch",
+    "users": [
+        "alex",
+        "mira",
+        "poppy",
+        "alex"
+    ],
+    "expenses": [{
+        "amount": 4561,
+        "paidBy": "poppy"
+    }]
+}]}
